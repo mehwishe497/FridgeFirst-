@@ -30,9 +30,22 @@ Per the instructor's conditional approval, the recipe dataset (`data/recipes.jso
 *(Note: Recipe collection and dataset creation are planned for Phase 2 and are not yet implemented.)*
 
 ## Current Development Status
-- **Phase 1 (Project Foundation):** In progress / initial setup.
-  - Project folder structure, documentation, `.gitignore`, `requirements.txt`, and AI-use log initialized.
-  - **Not yet implemented:** Recipe dataset (`recipes.json`), test cases (`test_cases.json`), data models, data loader, search problem formulation, AI search algorithms (DFS, UCS), desktop GUI, and experiment graphs.
+- **Phase 1 (Project Foundation):** Completed.
+  - Project folder structure, initial documentation, `.gitignore`, `requirements.txt`, and AI-use log created and pushed to `main`.
+- **Phase 2 (Dataset, Models & Problem Formulation):** Completed.
+  - Collected **51 authentic Pakistani recipes** in `data/recipes.json` from trusted sources (Food Fusion, Masala TV, SooperChef, Flour & Spice, Tea for Turmeric), each with a verified recipe-specific source URL, preserved original ingredient names/quantities, and canonical planning units (`g`, `ml`, `pcs`). (A backup of the pre-cleanup 55-recipe file is saved in `data/recipes.backup.json`.)
+  - Added beginner-friendly data models (`src/models.py`) and JSON loader/validator (`src/data_loader.py`).
+  - Added 6 fridge test scenarios in `data/test_cases.json`.
+  - Documented the search problem formulation in `report/problem_formulation.md`.
+  - Added unit tests in `tests/test_phase2.py`.
+- **Not yet implemented (Planned for Phase 3+):** Search problem implementation (`problem.py`), AI search algorithms (DFS, UCS, A*), desktop GUI, and experiment graphs.
+
+## How to Run the Data Loader and Tests (Windows)
+From the project root (`AI_FINAL_PROJECT`):
+```powershell
+python -c "from src.data_loader import load_recipes, load_test_cases; print('Recipes:', len(load_recipes())); print('Test cases:', len(load_test_cases()))"
+python -m unittest discover -s tests -v
+```
 
 ## Expected Project Structure
 ```text
@@ -47,13 +60,17 @@ AI_FINAL_PROJECT/
 │   └── test_cases.json
 │
 ├── src/
-│   └── __init__.py
+│   ├── __init__.py
+│   ├── models.py
+│   └── data_loader.py
 │
 ├── tests/
-│   └── __init__.py
+│   ├── __init__.py
+│   └── test_phase2.py
 │
 ├── results/
 │
 └── report/
-    └── ai_use_log.md
+    ├── ai_use_log.md
+    └── problem_formulation.md
 ```

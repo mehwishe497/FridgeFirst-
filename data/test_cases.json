@@ -1,0 +1,156 @@
+[
+  {
+    "test_case_id": "TC01",
+    "description": "Small weeknight fridge with chicken, rice, yogurt, and urgent tomatoes",
+    "available_ingredients": {
+      "chicken": 1200.0,
+      "rice": 1000.0,
+      "yogurt": 500.0,
+      "onion": 440.0,
+      "tomato": 615.0,
+      "ginger_garlic_paste": 90.0
+    },
+    "ingredient_units": {
+      "chicken": "g",
+      "rice": "g",
+      "yogurt": "g",
+      "onion": "g",
+      "tomato": "g",
+      "ginger_garlic_paste": "ml"
+    },
+    "urgent_ingredients": ["tomato", "chicken"],
+    "num_meals": 2
+  },
+  {
+    "test_case_id": "TC02",
+    "description": "Vegetarian fridge with spinach, paneer, potatoes, peas, and urgent spinach",
+    "available_ingredients": {
+      "spinach": 240.0,
+      "paneer": 400.0,
+      "potato": 1200.0,
+      "green_peas": 435.0,
+      "onion": 660.0,
+      "tomato": 738.0
+    },
+    "ingredient_units": {
+      "spinach": "g",
+      "paneer": "g",
+      "potato": "g",
+      "green_peas": "g",
+      "onion": "g",
+      "tomato": "g"
+    },
+    "urgent_ingredients": ["spinach", "paneer"],
+    "num_meals": 3
+  },
+  {
+    "test_case_id": "TC03",
+    "description": "Beef mince and lentils fridge for 3 meals with urgent mince",
+    "available_ingredients": {
+      "beef_mince": 1500.0,
+      "chana_daal": 600.0,
+      "potato": 900.0,
+      "onion": 880.0,
+      "tomato": 738.0,
+      "egg": 4.0,
+      "yogurt": 367.5
+    },
+    "ingredient_units": {
+      "beef_mince": "g",
+      "chana_daal": "g",
+      "potato": "g",
+      "onion": "g",
+      "tomato": "g",
+      "egg": "pcs",
+      "yogurt": "g"
+    },
+    "urgent_ingredients": ["beef_mince"],
+    "num_meals": 3
+  },
+  {
+    "test_case_id": "TC04",
+    "description": "Dairy and dessert fridge with urgent milk and carrots",
+    "available_ingredients": {
+      "milk": 4000.0,
+      "carrot": 2000.0,
+      "rice": 600.0,
+      "sugar": 800.0,
+      "bread_slices": 8.0,
+      "cream": 240.0,
+      "yogurt": 245.0
+    },
+    "ingredient_units": {
+      "milk": "ml",
+      "carrot": "g",
+      "rice": "g",
+      "sugar": "g",
+      "bread_slices": "pcs",
+      "cream": "ml",
+      "yogurt": "g"
+    },
+    "urgent_ingredients": ["milk", "carrot"],
+    "num_meals": 4
+  },
+  {
+    "test_case_id": "TC05",
+    "description": "Mixed family fridge for 5 meals with chicken, mutton, lentils, and vegetables",
+    "available_ingredients": {
+      "chicken": 1500.0,
+      "mutton": 1000.0,
+      "rice": 1500.0,
+      "potato": 1500.0,
+      "onion": 1100.0,
+      "tomato": 1230.0,
+      "yogurt": 735.0,
+      "chana_daal": 400.0,
+      "masoor_daal": 380.0
+    },
+    "ingredient_units": {
+      "chicken": "g",
+      "mutton": "g",
+      "rice": "g",
+      "potato": "g",
+      "onion": "g",
+      "tomato": "g",
+      "yogurt": "g",
+      "chana_daal": "g",
+      "masoor_daal": "g"
+    },
+    "urgent_ingredients": ["chicken", "tomato", "yogurt"],
+    "num_meals": 5
+  },
+  {
+    "test_case_id": "TC06",
+    "description": "Full weekly fridge scenario for 7 meals",
+    "available_ingredients": {
+      "chicken": 2000.0,
+      "beef_mince": 1000.0,
+      "rice": 2000.0,
+      "potato": 1800.0,
+      "onion": 1320.0,
+      "tomato": 1476.0,
+      "yogurt": 980.0,
+      "milk": 2000.0,
+      "sugar": 600.0,
+      "green_peas": 362.5,
+      "egg": 6.0,
+      "chana_daal": 500.0
+    },
+    "ingredient_units": {
+      "chicken": "g",
+      "beef_mince": "g",
+      "rice": "g",
+      "potato": "g",
+      "onion": "g",
+      "tomato": "g",
+      "yogurt": "g",
+      "milk": "ml",
+      "sugar": "g",
+      "green_peas": "g",
+      "egg": "pcs",
+      "chana_daal": "g"
+    },
+    "urgent_ingredients": ["milk", "yogurt", "chicken"],
+    "num_meals": 7
+  }
+]

@@ -1,0 +1,3781 @@
+[
+  {
+    "recipe_id": "PK001",
+    "recipe_name": "Highway Style Chicken Karahi",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=DiEv4eqfAQw",
+    "ingredients": [
+      {
+        "original_name": "Chicken (karahi cut)",
+        "original_quantity": "500 g to 750 g",
+        "normalized_name": "chicken",
+        "planning_quantity": 625.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (blanched and pureed)",
+        "original_quantity": "2 large",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic crushed",
+        "original_quantity": "3 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 45.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "8-9",
+        "normalized_name": "green_chili",
+        "planning_quantity": 40.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "1 tbs",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil / Ghee",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Crushed red chili",
+        "original_quantity": "1 tbs",
+        "normalized_name": "crushed_red_chili",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Crushed coriander seeds",
+        "original_quantity": "2.5 tbs",
+        "normalized_name": "coriander_seeds",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Red chili powder",
+        "original_quantity": "1 tsp",
+        "normalized_name": "red_chili_powder",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Crushed cumin seeds",
+        "original_quantity": "1.5 tbs",
+        "normalized_name": "cumin_seeds",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Black pepper powder",
+        "original_quantity": "0.5 tsp",
+        "normalized_name": "black_pepper",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt",
+        "original_quantity": "1.5 tsp",
+        "normalized_name": "salt",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK002",
+    "recipe_name": "Simplest Chicken Biryani",
+    "category": "Rice",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/simplest-biryani/",
+    "ingredients": [
+      {
+        "original_name": "Chicken",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sella rice",
+        "original_quantity": "500 g",
+        "normalized_name": "rice",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 245.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "1 large",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies (chopped)",
+        "original_quantity": "4-5",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh coriander (chopped)",
+        "original_quantity": "2 tbs",
+        "normalized_name": "fresh_coriander",
+        "planning_quantity": 2.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Mint leaves (chopped)",
+        "original_quantity": "2 tbs",
+        "normalized_name": "mint_leaves",
+        "planning_quantity": 3.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2 tbs",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "5-6 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt",
+        "original_quantity": "2 tbs total",
+        "normalized_name": "salt",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Whole and ground spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK003",
+    "recipe_name": "Beef Nihari",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/beef-nihari-simplified/",
+    "ingredients": [
+      {
+        "original_name": "Beef bong (shank)",
+        "original_quantity": "750 g",
+        "normalized_name": "beef",
+        "planning_quantity": 750.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Beef bones",
+        "original_quantity": "250 g",
+        "normalized_name": "beef_bones",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Wheat flour (Atta)",
+        "original_quantity": "3 tbs",
+        "normalized_name": "wheat_flour",
+        "planning_quantity": 22.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Gram flour (Besan)",
+        "original_quantity": "3 tbs",
+        "normalized_name": "gram_flour",
+        "planning_quantity": 18.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil or ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "2 litres",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Homemade Nihari masala spices and salt",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK004",
+    "recipe_name": "Fry Mash Daal",
+    "category": "Daal",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=K3erpcYpjIw",
+    "ingredients": [
+      {
+        "original_name": "Mash daal (white lentil gram)",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "mash_daal",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (pureed)",
+        "original_quantity": "2 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs + 1 tsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 19.95,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ghee / Oil",
+        "original_quantity": "1/3 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "2 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK005",
+    "recipe_name": "Classic Mutton Masala",
+    "category": "Mutton",
+    "source_name": "Masala TV",
+    "source_url": "https://masala.tv/mutton-masala-quick-recipes/",
+    "ingredients": [
+      {
+        "original_name": "Mutton",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "mutton",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion",
+        "original_quantity": "250 g",
+        "normalized_name": "onion",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "250 g",
+        "normalized_name": "tomato",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "250 g",
+        "normalized_name": "yogurt",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Butter",
+        "original_quantity": "50 g",
+        "normalized_name": "butter",
+        "planning_quantity": 50.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1-2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "4-6",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "2 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK006",
+    "recipe_name": "Creamy Murgh Reshmi",
+    "category": "Chicken",
+    "source_name": "Masala TV",
+    "source_url": "https://www.youtube.com/watch?v=wrXaOY-byLo",
+    "ingredients": [
+      {
+        "original_name": "Chicken (cut into 8 pieces)",
+        "original_quantity": "1 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (beaten)",
+        "original_quantity": "1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 245.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh cream",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 120.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2-3 tbsp",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 37.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Almond / Cashew paste",
+        "original_quantity": "2-3 tbsp",
+        "normalized_name": "nut_paste",
+        "planning_quantity": 37.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil / Ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK007",
+    "recipe_name": "Mutton and Vegetable Hotpot",
+    "category": "Mutton",
+    "source_name": "Masala TV",
+    "source_url": "https://masala.tv/mutton-vegetable-hotpot-by-shireen-anwar/",
+    "ingredients": [
+      {
+        "original_name": "Mutton",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "mutton",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes",
+        "original_quantity": "250 g",
+        "normalized_name": "potato",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Spinach (chopped)",
+        "original_quantity": "2 cups",
+        "normalized_name": "spinach",
+        "planning_quantity": 60.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Brinjals (Eggplant)",
+        "original_quantity": "2 small",
+        "normalized_name": "eggplant",
+        "planning_quantity": 400.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cluster beans (Gowar ki phalli)",
+        "original_quantity": "250 g",
+        "normalized_name": "cluster_beans",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "4",
+        "normalized_name": "tomato",
+        "planning_quantity": 492.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tamarind pulp",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "tamarind_pulp",
+        "planning_quantity": 60.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil",
+        "original_quantity": "1 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK008",
+    "recipe_name": "Chana Daal Tadka",
+    "category": "Daal",
+    "source_name": "SooperChef",
+    "source_url": "https://www.youtube.com/watch?v=wjuz95Nr5Pc",
+    "ingredients": [
+      {
+        "original_name": "Split chickpeas (Chana daal)",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "chana_daal",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (chopped)",
+        "original_quantity": "1 large",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "2 large",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "3-4",
+        "normalized_name": "green_chili",
+        "planning_quantity": 15.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil / Ghee",
+        "original_quantity": "2-3 tbsp + 0.25 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK009",
+    "recipe_name": "Aloo Gobhi",
+    "category": "Vegetable",
+    "source_name": "SooperChef",
+    "source_url": "https://www.youtube.com/watch?v=rIdf_tcuB0Y",
+    "ingredients": [
+      {
+        "original_name": "Cauliflower (Gobhi)",
+        "original_quantity": "1 kg",
+        "normalized_name": "cauliflower",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (Aloo)",
+        "original_quantity": "500 g",
+        "normalized_name": "potato",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 160.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "1 cup",
+        "normalized_name": "tomato",
+        "planning_quantity": 180.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "4-5",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "1 cup",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK010",
+    "recipe_name": "Bhindi Masala",
+    "category": "Vegetable",
+    "source_name": "SooperChef",
+    "source_url": "https://www.youtube.com/watch?v=P69JKdN7w7w",
+    "ingredients": [
+      {
+        "original_name": "Bhindi (Okra)",
+        "original_quantity": "1 kg",
+        "normalized_name": "okra",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "2 cups",
+        "normalized_name": "onion",
+        "planning_quantity": 320.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato puree",
+        "original_quantity": "1 cup",
+        "normalized_name": "tomato_puree",
+        "planning_quantity": 240.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 245.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger and garlic (chopped)",
+        "original_quantity": "2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies (chopped)",
+        "original_quantity": "3 tbsp",
+        "normalized_name": "green_chili",
+        "planning_quantity": 30.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil",
+        "original_quantity": "1.25 cups",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK011",
+    "recipe_name": "Keema Chawal",
+    "category": "Rice",
+    "source_name": "Flour & Spice",
+    "source_url": "https://www.flourandspiceblog.com/qeema-chawal-rice-ground-beef-pilaf/",
+    "ingredients": [
+      {
+        "original_name": "Basmati rice",
+        "original_quantity": "3.5 cups",
+        "normalized_name": "rice",
+        "planning_quantity": 647.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lean ground beef or mutton (keema)",
+        "original_quantity": "1 lb",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 454.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (diced)",
+        "original_quantity": "1 regular",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (diced)",
+        "original_quantity": "2",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic paste",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger paste",
+        "original_quantity": "1 heaped tsp",
+        "normalized_name": "ginger_paste",
+        "planning_quantity": 5.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "2 tbsp",
+        "normalized_name": "yogurt",
+        "planning_quantity": 30.6,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh cilantro",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "fresh_coriander",
+        "planning_quantity": 8.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh mint",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "mint_leaves",
+        "planning_quantity": 6.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "as published",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK012",
+    "recipe_name": "Chicken Korma",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/danedaar-degi-chicken-korma/",
+    "ingredients": [
+      {
+        "original_name": "Chicken (Qorma cut)",
+        "original_quantity": "750 g to 1 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 875.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "2 large",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "1 to 1.5 cups",
+        "normalized_name": "yogurt",
+        "planning_quantity": 306.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1-2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cashew nuts",
+        "original_quantity": "15-20",
+        "normalized_name": "cashew_nuts",
+        "planning_quantity": 22.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ghee / Oil",
+        "original_quantity": "0.75 to 1 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK013",
+    "recipe_name": "Chicken Pulao",
+    "category": "Rice",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/qalandari-chicken-pulao/",
+    "ingredients": [
+      {
+        "original_name": "Basmati or Sella rice",
+        "original_quantity": "500 g to 750 g",
+        "normalized_name": "rice",
+        "planning_quantity": 625.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chicken",
+        "original_quantity": "500 g to 750 g",
+        "normalized_name": "chicken",
+        "planning_quantity": 625.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato",
+        "original_quantity": "1 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 123.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 122.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1.5 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ghee / Oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and whole/ground spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK014",
+    "recipe_name": "Boneless Chicken Handi",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=dm92ecyoaEQ",
+    "ingredients": [
+      {
+        "original_name": "Boneless chicken (cubes)",
+        "original_quantity": "750 g",
+        "normalized_name": "chicken_boneless",
+        "planning_quantity": 750.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "3-4 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.5 to 1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 183.75,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Dairy cream",
+        "original_quantity": "0.5 to 0.75 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 120.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Butter",
+        "original_quantity": "2 tbs",
+        "normalized_name": "butter",
+        "planning_quantity": 28.4,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1-2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "2-3 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK015",
+    "recipe_name": "Chicken Jalfrezi",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=6zYCE6MbTZo",
+    "ingredients": [
+      {
+        "original_name": "Boneless chicken (strips)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "chicken_boneless",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Capsicum",
+        "original_quantity": "1",
+        "normalized_name": "capsicum",
+        "planning_quantity": 120.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion",
+        "original_quantity": "1",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato",
+        "original_quantity": "1",
+        "normalized_name": "tomato",
+        "planning_quantity": 123.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Eggs",
+        "original_quantity": "2",
+        "normalized_name": "egg",
+        "planning_quantity": 2.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 10.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato ketchup",
+        "original_quantity": "4 tbs",
+        "normalized_name": "tomato_ketchup",
+        "planning_quantity": 60.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato paste",
+        "original_quantity": "2 tbs",
+        "normalized_name": "tomato_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil",
+        "original_quantity": "3-4 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt, soy sauce, and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK016",
+    "recipe_name": "Dhaba Style Aloo Keema",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=ewat8Dt52l8",
+    "ingredients": [
+      {
+        "original_name": "Beef qeema (mince)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (cubed)",
+        "original_quantity": "4 medium",
+        "normalized_name": "potato",
+        "planning_quantity": 600.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "2 large",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (grinded)",
+        "original_quantity": "3 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 61.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2-3",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK017",
+    "recipe_name": "Traditional Shami Kabab",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/shami-kabab-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Beef mince",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chana daal (split Bengal gram)",
+        "original_quantity": "200-250 g",
+        "normalized_name": "chana_daal",
+        "planning_quantity": 225.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion",
+        "original_quantity": "1 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1-2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Eggs",
+        "original_quantity": "1-2",
+        "normalized_name": "egg",
+        "planning_quantity": 1.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh coriander",
+        "original_quantity": "0.25-0.5 cup",
+        "normalized_name": "fresh_coriander",
+        "planning_quantity": 4.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Mint leaves",
+        "original_quantity": "0.25-0.5 cup",
+        "normalized_name": "mint_leaves",
+        "planning_quantity": 6.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil for frying",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "3-4 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK018",
+    "recipe_name": "Ultimate Chapli Kabab",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/the-ultimate-chapli-kabab-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Beef mince",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Maize flour (Makai ka atta)",
+        "original_quantity": "1 cup",
+        "normalized_name": "maize_flour",
+        "planning_quantity": 120.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Eggs",
+        "original_quantity": "1-2",
+        "normalized_name": "egg",
+        "planning_quantity": 1.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (chopped)",
+        "original_quantity": "3 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 330.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "2 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies (chopped)",
+        "original_quantity": "10-12",
+        "normalized_name": "green_chili",
+        "planning_quantity": 50.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil for shallow frying",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK019",
+    "recipe_name": "Beef Yakhni Pulao",
+    "category": "Rice",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/beef-yakhni-pulao/",
+    "ingredients": [
+      {
+        "original_name": "Beef mix boti",
+        "original_quantity": "500 g to 750 g",
+        "normalized_name": "beef",
+        "planning_quantity": 625.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sella rice",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "rice",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 122.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs + 1.5 tsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ghee or cooking oil",
+        "original_quantity": "0.25-0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "1.5 litres",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and potli spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK020",
+    "recipe_name": "Kadhi Pakora",
+    "category": "Daal",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/kadhi-chawal/",
+    "ingredients": [
+      {
+        "original_name": "Sour yogurt (Dahi)",
+        "original_quantity": "500 g",
+        "normalized_name": "yogurt",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Gram flour (Baisan)",
+        "original_quantity": "2.5 cups total",
+        "normalized_name": "gram_flour",
+        "planning_quantity": 230.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "3 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 330.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic cloves (sliced for tadka)",
+        "original_quantity": "4-5",
+        "normalized_name": "garlic",
+        "planning_quantity": 12.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup + 2 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "6-8 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK022",
+    "recipe_name": "Dhaba Style Mix Vegetable",
+    "category": "Vegetable",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/dhaba-style-mix-vegetable/",
+    "ingredients": [
+      {
+        "original_name": "Potatoes (cubed)",
+        "original_quantity": "2 large",
+        "normalized_name": "potato",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Carrots (cubed)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "carrot",
+        "planning_quantity": 64.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cauliflower (florets)",
+        "original_quantity": "2 cups",
+        "normalized_name": "cauliflower",
+        "planning_quantity": 214.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green peas",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "green_peas",
+        "planning_quantity": 72.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Capsicum (cubed)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "capsicum",
+        "planning_quantity": 75.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "1 large",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "2 large",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger (chopped)",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger",
+        "planning_quantity": 6.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic cloves",
+        "original_quantity": "3-4",
+        "normalized_name": "garlic",
+        "planning_quantity": 9.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK023",
+    "recipe_name": "Gajar ka Halwa",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=JTUB_HxUsCM",
+    "ingredients": [
+      {
+        "original_name": "Carrots (peeled and grated)",
+        "original_quantity": "2 kg",
+        "normalized_name": "carrot",
+        "planning_quantity": 2000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Milk",
+        "original_quantity": "2 kg",
+        "normalized_name": "milk",
+        "planning_quantity": 2000.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "sugar",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Khoya (Mawa)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "khoya",
+        "planning_quantity": 100.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Desi ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Cardamom and nutmeg powder",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK024",
+    "recipe_name": "Sheer Khurma",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/sheer-khurma-2/",
+    "ingredients": [
+      {
+        "original_name": "Full cream milk",
+        "original_quantity": "1 litre",
+        "normalized_name": "milk",
+        "planning_quantity": 1000.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Vermicelli (Sawaiyan)",
+        "original_quantity": "40 g",
+        "normalized_name": "vermicelli",
+        "planning_quantity": 40.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "sugar",
+        "planning_quantity": 100.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Dry dates (Chuwaray)",
+        "original_quantity": "8-10",
+        "normalized_name": "dry_dates",
+        "planning_quantity": 8.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Almonds, pistachios, cashews",
+        "original_quantity": "8-10 each",
+        "normalized_name": "mixed_nuts",
+        "planning_quantity": 28.8,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Raisins",
+        "original_quantity": "1 tbs",
+        "normalized_name": "raisins",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Desi ghee",
+        "original_quantity": "2-4 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Cardamom and kewra water",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK025",
+    "recipe_name": "Shahi Zarda",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/biye-barir-shahi-zarda/",
+    "ingredients": [
+      {
+        "original_name": "Sella rice",
+        "original_quantity": "500 g",
+        "normalized_name": "rice",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "sugar",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon",
+        "original_quantity": "1 whole",
+        "normalized_name": "lemon",
+        "planning_quantity": 1.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "2 litres + 0.5 cup",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt, food color, and whole spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK026",
+    "recipe_name": "Traditional Rice Kheer",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=no2OABEwsKo",
+    "ingredients": [
+      {
+        "original_name": "Fresh milk",
+        "original_quantity": "1.5 to 2 litres",
+        "normalized_name": "milk",
+        "planning_quantity": 1750.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Rice (Chawal)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "rice",
+        "planning_quantity": 46.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "sugar",
+        "planning_quantity": 100.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chopped almonds and pistachios",
+        "original_quantity": "2-3 tbs",
+        "normalized_name": "mixed_nuts",
+        "planning_quantity": 22.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cardamom powder",
+        "original_quantity": "0.5 tsp",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK027",
+    "recipe_name": "Dhaba-Style Aloo Paratha",
+    "category": "Breakfast",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=r3WcoTLE-zQ",
+    "ingredients": [
+      {
+        "original_name": "Potatoes (boiled)",
+        "original_quantity": "600 g",
+        "normalized_name": "potato",
+        "planning_quantity": 600.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "All-purpose flour (Maida)",
+        "original_quantity": "500 g",
+        "normalized_name": "all_purpose_flour",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Whole wheat flour (Chakki atta)",
+        "original_quantity": "1 cup",
+        "normalized_name": "wheat_flour",
+        "planning_quantity": 120.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Warm milk",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "milk",
+        "planning_quantity": 360.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Roasted gram flour (Baisan)",
+        "original_quantity": "3 tbs",
+        "normalized_name": "gram_flour",
+        "planning_quantity": 18.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic (chopped)",
+        "original_quantity": "1 tbs",
+        "normalized_name": "garlic",
+        "planning_quantity": 8.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chili (chopped)",
+        "original_quantity": "1 tbs",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil and ghee",
+        "original_quantity": "as published",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK028",
+    "recipe_name": "Classic Suji ka Halwa",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=ObWsV8fkAeY",
+    "ingredients": [
+      {
+        "original_name": "Semolina (Sooji)",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "semolina",
+        "planning_quantity": 125.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "1.25 cups",
+        "normalized_name": "sugar",
+        "planning_quantity": 250.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Desi ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "3 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Green cardamom and kewra",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK029",
+    "recipe_name": "Special Dahi Chana Chaat",
+    "category": "Snacks",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/shorts/66i1D2-S6tI",
+    "ingredients": [
+      {
+        "original_name": "White chickpeas (boiled)",
+        "original_quantity": "3 cups",
+        "normalized_name": "chickpeas",
+        "planning_quantity": 492.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (boiled and cubed)",
+        "original_quantity": "1-2 cups",
+        "normalized_name": "potato",
+        "planning_quantity": 225.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "yogurt",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (chopped)",
+        "original_quantity": "0.5-1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 120.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato (chopped)",
+        "original_quantity": "0.5-1 cup",
+        "normalized_name": "tomato",
+        "planning_quantity": 135.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chaat masala",
+        "original_quantity": "to taste",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK030",
+    "recipe_name": "Chicken White Karahi",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=CUSySy6XiwQ",
+    "ingredients": [
+      {
+        "original_name": "Chicken (karahi cut)",
+        "original_quantity": "500 g to 750 g",
+        "normalized_name": "chicken",
+        "planning_quantity": 625.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.75 to 1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 183.75,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Dairy cream",
+        "original_quantity": "4 tbsp to 0.75 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 120.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1-2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "4-6",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "3-4 tbsp",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK031",
+    "recipe_name": "Tandoori Chicken Tikka",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=8HT9Gc8vtQE",
+    "ingredients": [
+      {
+        "original_name": "Chicken (leg or breast quarters)",
+        "original_quantity": "4 pieces",
+        "normalized_name": "chicken_quarters",
+        "planning_quantity": 4.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 183.75,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2-3 tbsp",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 37.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Gram flour (Besan)",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "gram_flour",
+        "planning_quantity": 6.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Butter / Oil",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt, food color, and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK032",
+    "recipe_name": "Ginger Chicken",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=GtIss59aCc4",
+    "ingredients": [
+      {
+        "original_name": "Chicken",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (chopped)",
+        "original_quantity": "1 large",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "3 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 61.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger paste",
+        "original_quantity": "1.5 tbsp",
+        "normalized_name": "ginger_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic paste",
+        "original_quantity": "1 tsp",
+        "normalized_name": "garlic_paste",
+        "planning_quantity": 5.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "3 tbsp",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK033",
+    "recipe_name": "Lahori Chargha",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=ks1REEAm8q8",
+    "ingredients": [
+      {
+        "original_name": "Whole chicken",
+        "original_quantity": "1 kg to 1.25 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 1125.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Egg",
+        "original_quantity": "1",
+        "normalized_name": "egg",
+        "planning_quantity": 1.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cornflour",
+        "original_quantity": "1.5-2 tbsp",
+        "normalized_name": "cornflour",
+        "planning_quantity": 12.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2-3 tbsp",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 37.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Vinegar",
+        "original_quantity": "4 tbsp",
+        "normalized_name": "vinegar",
+        "planning_quantity": 60.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil for deep frying",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt, food color, and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK034",
+    "recipe_name": "Mutton Karahi Gosht",
+    "category": "Mutton",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/mutton-karahi-gosht/",
+    "ingredients": [
+      {
+        "original_name": "Mutton mix boti",
+        "original_quantity": "1 kg",
+        "normalized_name": "mutton",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Pyaz (Onion) chopped",
+        "original_quantity": "1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 160.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tamatar (Tomatoes) chopped",
+        "original_quantity": "3 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Dahi (Yogurt) whisked",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 122.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "as published",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK035",
+    "recipe_name": "Authentic Mutton Paya",
+    "category": "Mutton",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/authentic-mutton-paya/",
+    "ingredients": [
+      {
+        "original_name": "Mutton paya (trotters)",
+        "original_quantity": "6 pieces",
+        "normalized_name": "mutton_paya",
+        "planning_quantity": 6.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Pyaz (Onion) roughly sliced",
+        "original_quantity": "1 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Pyaz (Onion) fried",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 120.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Dahi (Yogurt) whisked",
+        "original_quantity": "4-5 tbs",
+        "normalized_name": "yogurt",
+        "planning_quantity": 68.85,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "as published",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK036",
+    "recipe_name": "Daal Gosht Handi",
+    "category": "Mutton",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=z6hbsj_BFeI",
+    "ingredients": [
+      {
+        "original_name": "Gosht (Mutton)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "mutton",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Masoor daal (Split red lentil)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "masoor_daal",
+        "planning_quantity": 47.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Moong daal (Split yellow lentil)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "moong_daal",
+        "planning_quantity": 50.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chana daal (Split bengal gram)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "chana_daal",
+        "planning_quantity": 100.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Pyaz (Onion) sliced",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tamatar (Tomatoes) chopped",
+        "original_quantity": "2 small",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Adrak Lehsan paste (Ginger garlic paste)",
+        "original_quantity": "2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lehsan (Garlic) cloves for tadka",
+        "original_quantity": "3 cloves",
+        "normalized_name": "garlic",
+        "planning_quantity": 9.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil",
+        "original_quantity": "0.25 cup + 2-3 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "5 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK037",
+    "recipe_name": "Palak Paneer",
+    "category": "Vegetable",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/palak-paneer-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Spinach (Palak)",
+        "original_quantity": "6 cups",
+        "normalized_name": "spinach",
+        "planning_quantity": 180.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Paneer (Cottage cheese)",
+        "original_quantity": "200 g",
+        "normalized_name": "paneer",
+        "planning_quantity": 200.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 160.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (finely chopped)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "tomato",
+        "planning_quantity": 45.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cashew nuts",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "cashew_nuts",
+        "planning_quantity": 34.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "4-5",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger paste",
+        "original_quantity": "1 tsp",
+        "normalized_name": "ginger_paste",
+        "planning_quantity": 5.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic paste",
+        "original_quantity": "1 tsp",
+        "normalized_name": "garlic_paste",
+        "planning_quantity": 5.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "2 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "7-8 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK038",
+    "recipe_name": "BBQ Baingan ka Bharta",
+    "category": "Vegetable",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/bbq-baingan-brinjal-ka-bharta-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Aubergine / Brinjal (Baingan)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "eggplant",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "onion",
+        "planning_quantity": 240.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "1-2 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "2 tsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 10.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "4-6",
+        "normalized_name": "green_chili",
+        "planning_quantity": 20.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh coriander (chopped)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "fresh_coriander",
+        "planning_quantity": 4.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK039",
+    "recipe_name": "Masala Chana Daal",
+    "category": "Daal",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=72Sy9j7DLVk",
+    "ingredients": [
+      {
+        "original_name": "Chana daal (split Bengal gram)",
+        "original_quantity": "1 cup",
+        "normalized_name": "chana_daal",
+        "planning_quantity": 200.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Moong daal (yellow lentil)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "moong_daal",
+        "planning_quantity": 50.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (finely chopped)",
+        "original_quantity": "2 large",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger (grated)",
+        "original_quantity": "0.5 tbs",
+        "normalized_name": "ginger",
+        "planning_quantity": 3.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic (grated + sliced)",
+        "original_quantity": "1 tbs + 2 cloves",
+        "normalized_name": "garlic",
+        "planning_quantity": 8.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chili (crushed)",
+        "original_quantity": "1.5 tsp",
+        "normalized_name": "green_chili",
+        "planning_quantity": 4.95,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "7-9 tbs total",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "5 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK040",
+    "recipe_name": "Malka Masoor Daal",
+    "category": "Daal",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/shorts/NsRsfrQq8Ok",
+    "ingredients": [
+      {
+        "original_name": "Kali masoor daal",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "masoor_daal",
+        "planning_quantity": 285.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato",
+        "original_quantity": "1 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 123.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tamarind pulp (Imli)",
+        "original_quantity": "2-3 tbs",
+        "normalized_name": "tamarind_pulp",
+        "planning_quantity": 37.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic cloves (for tadka)",
+        "original_quantity": "2",
+        "normalized_name": "garlic",
+        "planning_quantity": 6.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "5 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK041",
+    "recipe_name": "Kashmiri Rajma Gravy",
+    "category": "Daal",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/kashmiri-rajma-pulao/",
+    "ingredients": [
+      {
+        "original_name": "Red kidney beans (Lal lobia)",
+        "original_quantity": "2 cups",
+        "normalized_name": "red_kidney_beans",
+        "planning_quantity": 368.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (pureed)",
+        "original_quantity": "1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 160.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (pureed)",
+        "original_quantity": "3 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic crushed",
+        "original_quantity": "1.5 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chili paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Mustard oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "1.5 litres",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK042",
+    "recipe_name": "Shahi Tukray",
+    "category": "Dessert",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=S0N5GoRTs1U",
+    "ingredients": [
+      {
+        "original_name": "Milk",
+        "original_quantity": "1 litre",
+        "normalized_name": "milk",
+        "planning_quantity": 1000.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cream",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 180.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Bread slices",
+        "original_quantity": "6-8",
+        "normalized_name": "bread_slices",
+        "planning_quantity": 6.0,
+        "planning_unit": "pcs",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar",
+        "original_quantity": "0.5 cup + 3-4 tbs",
+        "normalized_name": "sugar",
+        "planning_quantity": 150.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil or ghee for frying",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Cardamom, saffron, and rosewater",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK043",
+    "recipe_name": "Mango Lassi",
+    "category": "Drink",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=JvT2tjQEw7Q",
+    "ingredients": [
+      {
+        "original_name": "Mango cubes",
+        "original_quantity": "1 cup",
+        "normalized_name": "mango",
+        "planning_quantity": 165.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (Dahi)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 122.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Milk (Doodh)",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "milk",
+        "planning_quantity": 120.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Sugar (Cheeni)",
+        "original_quantity": "2 tbs",
+        "normalized_name": "sugar",
+        "planning_quantity": 25.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK044",
+    "recipe_name": "Street-Style Dahi Baray",
+    "category": "Snacks",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=6ieT9NiYSHI",
+    "ingredients": [
+      {
+        "original_name": "White lentil (Mash daal)",
+        "original_quantity": "1.5 cups",
+        "normalized_name": "mash_daal",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (Dahi)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "yogurt",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Milk",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "milk",
+        "planning_quantity": 180.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Powdered sugar",
+        "original_quantity": "1.5 tbs",
+        "normalized_name": "sugar",
+        "planning_quantity": 18.75,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil for frying",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt, baking soda, and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK045",
+    "recipe_name": "Qeema Karelay",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=C2p7idVXhE8",
+    "ingredients": [
+      {
+        "original_name": "Bitter gourd (Karelay)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "bitter_gourd",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chicken or beef mince (Qeema)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "5 large",
+        "normalized_name": "onion",
+        "planning_quantity": 550.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "5 large",
+        "normalized_name": "tomato",
+        "planning_quantity": 615.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1.5 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tamarind pulp (Imli)",
+        "original_quantity": "1.5 tsp",
+        "normalized_name": "tamarind_pulp",
+        "planning_quantity": 7.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "as required",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK048",
+    "recipe_name": "Chicken Makhani",
+    "category": "Chicken",
+    "source_name": "Masala TV",
+    "source_url": "https://masala.tv/chicken-makhani-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Boneless chicken",
+        "original_quantity": "1 kg",
+        "normalized_name": "chicken_boneless",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Butter",
+        "original_quantity": "100 g",
+        "normalized_name": "butter",
+        "planning_quantity": 100.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Fresh cream",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 120.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "1 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 245.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion paste",
+        "original_quantity": "1 cup",
+        "normalized_name": "onion",
+        "planning_quantity": 160.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomato paste",
+        "original_quantity": "2 cups",
+        "normalized_name": "tomato_paste",
+        "planning_quantity": 480.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Crushed black pepper and red chilies",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK049",
+    "recipe_name": "Masoor Dal",
+    "category": "Daal",
+    "source_name": "Tea for Turmeric",
+    "source_url": "https://www.teaforturmeric.com/masoor-dal/",
+    "ingredients": [
+      {
+        "original_name": "Masoor dal (red lentils)",
+        "original_quantity": "1 cup (190 g)",
+        "normalized_name": "masoor_daal",
+        "planning_quantity": 190.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yellow onion",
+        "original_quantity": "1 small-to-medium (150-200 g)",
+        "normalized_name": "onion",
+        "planning_quantity": 175.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes",
+        "original_quantity": "2 small (170 g)",
+        "normalized_name": "tomato",
+        "planning_quantity": 170.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Garlic cloves",
+        "original_quantity": "4-5",
+        "normalized_name": "garlic",
+        "planning_quantity": 12.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Neutral oil",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Water",
+        "original_quantity": "3.25 cups",
+        "normalized_name": "water",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK050",
+    "recipe_name": "Aloo Gosht",
+    "category": "Mutton",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/degi-aloo-gosht/",
+    "ingredients": [
+      {
+        "original_name": "Mutton or beef mix boti",
+        "original_quantity": "750 g",
+        "normalized_name": "mutton",
+        "planning_quantity": 750.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (peeled and halved)",
+        "original_quantity": "200 g to 500 g",
+        "normalized_name": "potato",
+        "planning_quantity": 350.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "1 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 110.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (chopped)",
+        "original_quantity": "2 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 122.5,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1.5-2 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 22.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Oil / Ghee",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK051",
+    "recipe_name": "Sindhi Biryani",
+    "category": "Rice",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=C7Je_4rdUlE",
+    "ingredients": [
+      {
+        "original_name": "Basmati Sella rice",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "rice",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Chicken",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "chicken",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onions (sliced)",
+        "original_quantity": "3 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 330.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (cubed)",
+        "original_quantity": "3 medium",
+        "normalized_name": "tomato",
+        "planning_quantity": 369.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (boiled)",
+        "original_quantity": "2-3",
+        "normalized_name": "potato",
+        "planning_quantity": 300.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt",
+        "original_quantity": "0.75 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 183.75,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2 tbs",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "0.5 cup",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK052",
+    "recipe_name": "Chicken Malai Boti",
+    "category": "Chicken",
+    "source_name": "Food Fusion",
+    "source_url": "https://www.youtube.com/watch?v=DL0w2dmBgTc",
+    "ingredients": [
+      {
+        "original_name": "Boneless chicken (thigh cubes)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "chicken_boneless",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Yogurt (whisked)",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "yogurt",
+        "planning_quantity": 61.25,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Heavy cream",
+        "original_quantity": "0.25 cup",
+        "normalized_name": "cream",
+        "planning_quantity": 60.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cornflour",
+        "original_quantity": "1 tbs",
+        "normalized_name": "cornflour",
+        "planning_quantity": 8.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "2 tbs",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 30.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Melted butter",
+        "original_quantity": "1 tbs",
+        "normalized_name": "butter",
+        "planning_quantity": 14.2,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK053",
+    "recipe_name": "Aloo Turai Bhujia",
+    "category": "Vegetable",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/aloo-turai-bhujia-and-arvi-bhujia/",
+    "ingredients": [
+      {
+        "original_name": "Ridge gourd (Turai)",
+        "original_quantity": "1 kg",
+        "normalized_name": "ridge_gourd",
+        "planning_quantity": 1000.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Potatoes (sliced)",
+        "original_quantity": "3 medium",
+        "normalized_name": "potato",
+        "planning_quantity": 450.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Tomatoes (sliced)",
+        "original_quantity": "2",
+        "normalized_name": "tomato",
+        "planning_quantity": 246.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1.5 tsp",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 7.5,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Lemon juice",
+        "original_quantity": "1 tbs",
+        "normalized_name": "lemon_juice",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Green chilies",
+        "original_quantity": "2-3",
+        "normalized_name": "green_chili",
+        "planning_quantity": 10.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "6-8 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Salt and spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  },
+  {
+    "recipe_id": "PK055",
+    "recipe_name": "Keema Matar",
+    "category": "Beef",
+    "source_name": "Food Fusion",
+    "source_url": "https://foodfusion.com/recipe/matar-qeema-recipe/",
+    "ingredients": [
+      {
+        "original_name": "Beef mince (hand-chopped)",
+        "original_quantity": "0.5 kg",
+        "normalized_name": "beef_mince",
+        "planning_quantity": 500.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Onion (sliced)",
+        "original_quantity": "2 medium",
+        "normalized_name": "onion",
+        "planning_quantity": 220.0,
+        "planning_unit": "g",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Ginger-garlic paste",
+        "original_quantity": "1 tbs",
+        "normalized_name": "ginger_garlic_paste",
+        "planning_quantity": 15.0,
+        "planning_unit": "ml",
+        "excluded_from_planning": false
+      },
+      {
+        "original_name": "Cooking oil",
+        "original_quantity": "2-3 tbs",
+        "normalized_name": "cooking_oil",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      },
+      {
+        "original_name": "Whole and ground spices",
+        "original_quantity": "as published",
+        "normalized_name": "spices",
+        "planning_quantity": null,
+        "planning_unit": null,
+        "excluded_from_planning": true
+      }
+    ]
+  }
+]
